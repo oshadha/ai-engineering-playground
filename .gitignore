@@ -1,0 +1,15 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/AiPlayground/AiPlayground.Domain/obj
+/AiPlayground/tests/AiPlayground.Tests/obj
+/AiPlayground/src/AiPlayground.Api/obj
+/AiPlayground/src/AiPlayground.Application/obj
+/AiPlayground/src/AiPlayground.Infrastructure/obj
+/AiPlayground/.vs/AiPlayground.slnx/DesignTimeBuild
+/AiPlayground/.vs/AiPlayground.slnx/FileContentIndex
+/AiPlayground/.vs/AiPlayground.slnx/v18/.futdcache.v2
+/AiPlayground/.vs/AiPlayground.slnx/v18/.suo
+/AiPlayground/.vs/AiPlayground.slnx/v18/DocumentLayout.backup.json
+/AiPlayground/.vs/AiPlayground.slnx/v18/DocumentLayout.json

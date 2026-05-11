@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="AiPlayground.Domain/AiPlayground.Domain.csproj" Id="19c7bf9d-b3b8-47be-ae1a-9381cf336a88" />
+    <Project Path="src/AiPlayground.Api/AiPlayground.Api.csproj" Id="5ad46348-fae4-44f1-944b-19ed785cd2d1" />
+    <Project Path="src/AiPlayground.Application/AiPlayground.Application.csproj" Id="3e941015-763a-4da3-be43-5dfadb79cd87" />
+    <Project Path="src/AiPlayground.Infrastructure/AiPlayground.Infrastructure.csproj" Id="86d0cbd1-021b-45ed-a458-88437e28d639" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AiPlayground.Tests/AiPlayground.Tests.csproj" Id="87c2a821-fe0d-45ac-a35d-b9151bf0e571" />
+  </Folder>
+</Solution>
